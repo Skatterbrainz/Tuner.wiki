@@ -25,6 +25,44 @@ Invoke-TunerQuickSetup -Configuration SysAdmin -NewName "W10-001" -BGInfo
 
 ## Post Installation 
 
-1. Click the Start Menu and review the installed applications.
-2. Open a PowerShell console and type ```Get-Module -ListAvailable``` to see which modules are installed.
+1. Open a CMD console (or PowerShell console) and type ```hostname``` to view the computer name.
+
+2. Click the Start Menu and review the installed applications.  You should find the following applications installed (latest versions available in Chocolately):
+
+   * Microsoft Office 365 ProPlus
+   * Microsoft Teams
+   * 7-zip
+   * Notepad++
+   * Paint.net
+   * VLC Player
+   * Brave browser
+   * Google Chrome browser
+   * Google Backup and Sync client
+   * TechSmith Jing (screen capture app)
+   * KeePass
+   * Visual Studio Code
+   * Visual Studio Code - VSCode-Icons extension
+   * Visual Studio Code - PowerShell extension
+   * Visual Studio Code - MSSQL extension
+   * Visual Studio Code - AzureRM-tools extension
+   * Slack
+   * Microsoft Azure Storage Explorer
+   * Microsoft Remote Desktop Connection Manager
+   * Git
+   * Putty
+   * Python runtime 3.7
+   * TeamViewer client
+   * Azure Powershell cmdlet library
+   * WMI Explorer
+   * Sysinternals Suite
+
+3. Open a PowerShell console and type ```Get-Module -ListAvailable``` to see which modules are installed.  You should find the following added:
+
+   * AzureRM
+   * powerline
+   * dbatools
+   * carbon
+   * platyps
+   * pswindowsupdate
+   * osbuilder
 
