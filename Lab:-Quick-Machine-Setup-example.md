@@ -2,6 +2,8 @@
 
 The ```Invoke-TunerQuickSetup``` function leverages the other functions in the Tuner module to build and configure a Windows 10 computer with a set of default parameters.  This includes PowerShell environment settings, installed software, installed PowerShell modules, software updates, renaming the computer and more.
 
+This exercise will configure a Windows 10 machine to suit a typical "system administrator" role.  This includes a preset list of applications, PowerShell modules and so forth.
+
 # Lab
 
 1. Launch a Windows 10 virtual machine (Hyper-V, VMware, VirtualBox, etc.)
