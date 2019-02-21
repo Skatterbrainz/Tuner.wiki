@@ -12,7 +12,7 @@ To Update the module (does not remove older versions):
 Update-Module tuner
 ```
 
-Update with only latest version installed:
+To Update the module with _only_ latest version installed (recommended):
 ```powershell
 Uninstall-Module tuner -AllVersions -Force
 Install-Module tuner
