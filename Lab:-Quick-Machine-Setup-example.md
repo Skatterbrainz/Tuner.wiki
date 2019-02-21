@@ -34,11 +34,15 @@ This exercise will configure a Windows 10 machine to suit a typical "system admi
 
 5. After the reboot, log back in.
 
-# Post Installation 
+# Review 
 
 1. Open a CMD console (or PowerShell console) and type ```hostname``` to view the computer name.
 
-2. Click the Start Menu and review the installed applications.  You should find the following applications installed (latest versions available in Chocolately):
+2. Open a PowerShell console and type ```Get-PSRepository``` to verify PSGallery is "Trusted"
+
+3. Type ```Get-Module``` to confirm PowerShellGet is 2.0.3 or later.
+
+4. Click the Start Menu and review the installed applications.  You should find the following applications installed (latest versions available in Chocolately):
 
    * Microsoft Office 365 ProPlus
    * Microsoft Teams
@@ -67,7 +71,7 @@ This exercise will configure a Windows 10 machine to suit a typical "system admi
    * WMI Explorer
    * Sysinternals Suite
 
-3. Open a PowerShell console and type ```Get-Module -ListAvailable``` to see which modules are installed.  You should find the following added:
+5. Open a PowerShell console and type ```Get-Module -ListAvailable``` to see which modules are installed.  You should find the following added:
 
    * AzureRM
    * powerline
@@ -76,3 +80,7 @@ This exercise will configure a Windows 10 machine to suit a typical "system admi
    * platyps
    * pswindowsupdate
    * osbuilder
+
+# Summary
+
+Try the same function with other options.  Use ```Get-Help Invoke-TunerQuickSetup -Detailed``` to see all the parameters and examples available.
