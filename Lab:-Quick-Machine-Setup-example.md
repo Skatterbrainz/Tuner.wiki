@@ -23,7 +23,8 @@ This exercise will configure a Windows 10 machine to suit a typical "system admi
    ```powershell
    Install-Module tuner
    ```
-(answer "Y" to all prompts during the module installation)
+
+   Note: Answer "Y" to all prompts during the module installation
 
    ```powershell
    Invoke-TunerQuickSetup -Configuration SysAdmin -NewName "W10-001" -BGInfo
