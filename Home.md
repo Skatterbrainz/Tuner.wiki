@@ -1,6 +1,8 @@
 # Welcome to the Tuner wiki!
 
-## Lab Demo
+## Lab Demos
+
+* Machine Quick Setup demo
 
 1. Launch a Windows 10 virtual machine (Hyper-V, VMware, VirtualBox, etc.)
 2. Log in with local administrator rights
