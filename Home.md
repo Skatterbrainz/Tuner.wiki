@@ -1,6 +1,23 @@
 # Tuner / PowerShell Module Guide
 
-## Lab Demos
+## Installation
 
-* Quick Machine Setup demo (https://github.com/Skatterbrainz/Tuner/wiki/Lab---Quick-Machine-Setup-example)
-* Remove Windows 10 bloatware
+To install the module:
+```powershell
+Install-Module tuner
+```
+
+To Update the module (does not remove older versions):
+```powershell
+Update-Module tuner
+```
+
+Update with only latest version installed:
+```powershell
+Uninstall-Module tuner -AllVersions -Force
+Install-Module tuner
+```
+
+## Demos
+
+Click on the links to the right to read more about commands included in this module and how to use them.
