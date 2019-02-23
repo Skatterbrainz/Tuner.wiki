@@ -75,3 +75,7 @@ This exercise will configure a Windows 10 machine to suit a typical "system admi
 # Summary
 
 Try the same function with other options.  Use ```Get-Help Invoke-TunerQuickSetup -Detailed``` to see all the parameters and examples available.
+
+# See Also
+
+  * https://github.com/Skatterbrainz/Tuner/blob/master/Docs/Invoke-TunerQuickSetup.md 
