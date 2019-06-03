@@ -1,6 +1,6 @@
 # Tuner / PowerShell Module Guide
 
-## What is it?
+## What is Tuner?
 
 Tuner is aimed at making it a little quicker to configure a desired state Windows 10 machine using some simple powershell scripts and modules.  This is often helpful when building standalone lab machines (virtual guests), and rebuilding personal devices.  
 
@@ -12,6 +12,7 @@ Tuner is aimed at making it a little quicker to configure a desired state Window
 * Install and enable BGInfo desktop mods (optional)
 * Set the default time zone (optional)
 * Rename the computer (optional) and restart
+* Clean up local disks
 
 ## Installation
 
@@ -30,6 +31,10 @@ To Update the module with _only_ latest version installed (recommended):
 Uninstall-Module tuner -AllVersions -Force
 Install-Module tuner
 ```
+
+## Documentation
+
+Refer to https://github.com/Skatterbrainz/Tuner/blob/master/Docs/
 
 ## Demos
 
