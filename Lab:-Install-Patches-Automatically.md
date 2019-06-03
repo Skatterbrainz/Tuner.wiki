@@ -1,6 +1,6 @@
 # Overview
 
-The ```Invoke-TunerPatching``` function leverages the **pswindowsupdate** module to scan, detect, download and install pending updates directly from the Microsoft Update site.  This function is invoked automatically when using ```Invoke-QuickSetup```.  This exercise will install pending updates for a Windows 10 machine.
+The ```Start-TunerPatching``` function leverages the **pswindowsupdate** module to scan, detect, download and install pending updates directly from the Microsoft Update site.  This function is invoked automatically when using ```Start-TunerQuickSetup```.  This exercise will install pending updates for a Windows 10 machine.
 
 # Lab setup
 
@@ -16,7 +16,7 @@ The ```Invoke-TunerPatching``` function leverages the **pswindowsupdate** module
 3. Open a PowerShell console: Right-click, "Run as Administrator"
 
    ```powershell
-   Invoke-TunerPatching
+   Start-TunerPatching
    ```
 4. When the patch process has completed, repeat it again, just to be sure follow-on patches are also identified and installed.
 
