@@ -1,6 +1,6 @@
 # Overview
 
-The ```Invoke-TunerQuickSetup``` function leverages the other functions in the Tuner module to build and configure a Windows 10 computer with a set of default parameters.  This includes PowerShell environment settings, installed software, installed PowerShell modules, software updates, renaming the computer and more.
+The ```Start-TunerQuickSetup``` function leverages the other functions in the Tuner module to build and configure a Windows 10 computer with a set of default parameters.  This includes PowerShell environment settings, installed software, installed PowerShell modules, software updates, renaming the computer and more.
 
 This exercise will configure a Windows 10 machine to suit a typical "system administrator" role.  This includes a preset list of applications, PowerShell modules and so forth.
 
@@ -18,7 +18,7 @@ This exercise will configure a Windows 10 machine to suit a typical "system admi
 3. Open a PowerShell console: Right-click, "Run as Administrator"
 
    ```powershell
-   Invoke-TunerQuickSetup -Configuration SysAdmin -NewName "W10-TEST" -BGInfo
+   Start-TunerQuickSetup -Configuration SysAdmin -NewName "W10-TEST" -BGInfo
    ```
 
 4. You will see a few prompts and a gridview form will be presented for you to select Appx packages to remove.  Common examples you can select are Windows Photos, XBox and Zune packages. After that, Chocolatey packages will be installed, PowerShell modules will be installed, patches will be downloaded and installed, the computer will be renamed to "W10-001" and rebooted.
@@ -74,7 +74,7 @@ This exercise will configure a Windows 10 machine to suit a typical "system admi
 
 # Summary
 
-Try the same function with other options.  Use ```Get-Help Invoke-TunerQuickSetup -Detailed``` to see all the parameters and examples available.
+Try the same function with other options.  Use ```Get-Help Start-TunerQuickSetup -Detailed``` to see all the parameters and examples available.
 
 # See Also
 
