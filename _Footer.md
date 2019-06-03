@@ -1,0 +1,1 @@
+Copyright &copy; 2019 skatterbrainz artificial research laboratory
