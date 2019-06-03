@@ -1,6 +1,6 @@
 # Overview
 
-The following lists describe the Chocolatey packages (https://chocolatey.org/packages) which are installed in relation to the ```-Configuration``` parameter of ```Invoke-TunerQuickSetup``` function.
+The following lists describe the Chocolatey packages (https://chocolatey.org/packages) which are installed in relation to the ```-Configuration``` parameter of ```Start-TunerQuickSetup``` function.
 
 # Basic
 
